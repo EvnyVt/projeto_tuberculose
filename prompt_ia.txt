@@ -1,0 +1,69 @@
+REGISTRO DE PROMPTS DE INTELIGÊNCIA ARTIFICIAL Projeto: Modelagem
+compartimental da tuberculose: análise dos efeitos do diagnóstico
+precoce e da adesão ao tratamento na dinâmica da doença Autora: Evny
+Vitória dos Santos Pereira
+
+OBSERVAÇÃO Este arquivo reúne uma versão consolidada dos principais
+pedidos feitos à ferramenta de inteligência artificial durante o
+desenvolvimento do projeto. Não é uma transcrição literal e integral de
+todas as conversas. Os pedidos abaixo foram organizados para documentar
+os tipos de apoio utilizados.
+
+1.  DEFINIÇÃO E ORIGINALIDADE DO TEMA “Ajude-me a desenvolver um tema
+    original para um projeto da disciplina de Modelagem
+    Matemático-Computacional Aplicada à Epidemiologia. O trabalho deve
+    abordar uma doença ou fenômeno com características epidemiológicas e
+    implementar um modelo compartimental. Evite reproduzir os temas dos
+    trabalhos de exemplo fornecidos pelo professor.”
+
+2.  PLANEJAMENTO DO MODELO “Com base no tema de tuberculose, proponha
+    uma estrutura de modelo compartimental que represente suscetíveis,
+    infecção latente recente, infecção latente estabilizada, doença
+    ativa sem tratamento, indivíduos em tratamento, recuperados e
+    óbitos. Explique o significado de cada compartimento e das
+    transições entre eles.”
+
+3.  FUNDAMENTAÇÃO MATEMÁTICA “Apresente um sistema de equações
+    diferenciais ordinárias para representar a dinâmica da tuberculose
+    nos compartimentos definidos. Explique o significado epidemiológico
+    de cada parâmetro e diferencie parâmetros fundamentados em fontes
+    técnicas daqueles que precisam ser assumidos como hipóteses.”
+
+4.  IMPLEMENTAÇÃO EM PYTHON “Ajude-me a implementar o modelo
+    compartimental em Python, utilizando bibliotecas adequadas para
+    cálculo numérico, resolução de equações diferenciais, organização de
+    dados e geração de gráficos. Explique como organizar os arquivos do
+    projeto e como executar o programa no Windows pelo VS Code.”
+
+5.  COMPARAÇÃO DE CENÁRIOS “Implemente cenários de simulação para
+    comparar uma situação de referência, diagnóstico mais rápido, melhor
+    adesão ao tratamento, pior adesão e uma intervenção combinada.
+    Apresente os resultados ao final do período simulado e gere gráficos
+    que permitam comparar os cenários.”
+
+6.  INTERPRETAÇÃO DOS RESULTADOS “Explique os resultados produzidos pelo
+    programa, incluindo o significado dos compartimentos, das tabelas e
+    dos gráficos. Diferencie os resultados matemáticos da simulação de
+    dados epidemiológicos observados e indique as limitações de uma
+    população sintética e de parâmetros hipotéticos.”
+
+7.  REVISÃO DO ARTIGO CIENTÍFICO “Revise o artigo do projeto para
+    verificar a coerência entre objetivo, fundamentação teórica,
+    equações, parâmetros, metodologia, tabelas, resultados e código
+    executado. Não invente resultados nem apresente como realizados
+    testes que não foram executados. Aponte as limitações e mantenha as
+    conclusões proporcionais aos resultados.”
+
+8.  ORGANIZAÇÃO DA ENTREGA “Oriente a organização dos arquivos
+    necessários para a entrega acadêmica, incluindo código-fonte, dados,
+    resultados, README, artigo científico e este registro de prompts,
+    além das instruções para publicação do projeto no GitHub.”
+
+DECLARAÇÃO DE USO A inteligência artificial foi utilizada como
+ferramenta de apoio para planejamento, esclarecimento de conceitos,
+estruturação e revisão do código, interpretação de resultados e
+organização do texto. A seleção do tema, a execução do programa, a
+conferência dos resultados e a responsabilidade pela versão final do
+trabalho permanecem sob responsabilidade da autora. As informações,
+parâmetros e referências utilizados no artigo devem ser conferidos nas
+fontes originais antes da entrega.
